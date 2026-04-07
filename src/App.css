@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+
+.app { max-width: 1100px; margin: 0 auto; padding: 32px 16px; }
+h1 { font-size: 24px; font-weight: bold; color: #333; margin-bottom: 20px; }
+h2 { font-size: 18px; font-weight: bold; color: #333; margin-bottom: 14px; }
+
+.section { background: #fff; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.flex-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+
+.input-base { flex: 1; min-width: 160px; padding: 9px 12px; font-size: 15px; border: 1px solid #ccc; border-radius: 8px; outline: none; }
+.input-base:focus { border-color: #c0392b; }
+
+.btn { padding: 9px 20px; font-size: 15px; background: #c0392b; color: white; border: none; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+.btn:hover { background: #a93226; }
+.btn:disabled { background: #b0a09e; cursor: not-allowed; }
+.btn-outline { background: transparent; color: #c0392b; border: 1px solid #c0392b; }
+.btn-outline:hover { background: #fdf0ee; }
+.btn-outline.small { padding: 4px 14px; font-size: 13px; }
+
+.result-box { margin-top: 14px; padding: 12px; background: #f9f9f9; border-radius: 8px; font-size: 15px; color: #333; min-height: 44px; border: 1px solid #eee; }
+.dict-word { font-size: 17px; font-weight: bold; color: #333; }
+.dict-type { font-size: 12px; color: #c0392b; background: #fdf0ee; padding: 2px 8px; border-radius: 12px; margin-left: 8px; }
+.dict-definition { margin-top: 6px; }
+.dict-example { margin-top: 4px; font-size: 13px; color: #666; font-style: italic; }
+.not-found { color: #999; }
+
+.translator-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.box-wrap { display: flex; flex-direction: column; gap: 6px; }
+.box-label { font-size: 13px; color: #555; font-weight: bold; }
+textarea { width: 100%; height: 140px; padding: 10px; font-size: 15px; border: 1px solid #ccc; border-radius: 8px; resize: none; background: #fff; color: #333; outline: none; font-family: Arial, sans-serif; }
+textarea:focus { border-color: #c0392b; }
+.rtl { direction: rtl; font-size: 17px; }
+
+.speak-btn { width: 100%; padding: 6px 8px; font-size: 13px; background: transparent; color: #c0392b; border: 1px solid #c0392b; border-radius: 8px; cursor: pointer; }
+.speak-btn:hover { background: #fdf0ee; }
+.speak-btn:disabled { color: #b0a09e; border-color: #b0a09e; cursor: not-allowed; }
+
+.chat-log { height: 200px; overflow-y: auto; border: 1px solid #eee; border-radius: 8px; padding: 10px; margin-bottom: 10px; background: #f9f9f9; display: flex; flex-direction: column; gap: 6px; }
+.msg { font-size: 14px; padding: 7px 12px; border-radius: 8px; max-width: 85%; }
+.msg.user { background: #c0392b; color: white; align-self: flex-end; }
+.msg.assistant { background: #fff; border: 1px solid #eee; color: #333; align-self: flex-start; }
+
+.status { margin-top: 10px; font-size: 13px; color: #666; text-align: center; }
+
+.tabs { display: flex; margin-bottom: 20px; border-bottom: 1px solid #ddd; }
+.tab { padding: 9px 20px; font-size: 14px; cursor: pointer; background: transparent; border: none; color: #888; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tab.active { color: #c0392b; border-bottom-color: #c0392b; font-weight: bold; }
+
+@media (max-width: 700px) { .translator-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .translator-grid { grid-template-columns: 1fr; } }
