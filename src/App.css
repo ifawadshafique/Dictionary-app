@@ -18,6 +18,21 @@ h2 { font-size: 18px; font-weight: bold; color: #333; margin-bottom: 14px; }
 .btn-outline:hover { background: #fdf0ee; }
 .btn-outline.small { padding: 4px 14px; font-size: 13px; }
 
+/* ── Save button ──────────────────────────────────────────────────────────── */
+.btn-save {
+  background: #2471a3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 9px 20px;
+  font-size: 15px;
+}
+.btn-save:hover { background: #1a5276; }
+.btn-save:disabled { background: #b0a09e; cursor: not-allowed; }
+.btn-save.small { padding: 4px 14px; font-size: 13px; }
+
 .result-box { margin-top: 14px; padding: 12px; background: #f9f9f9; border-radius: 8px; font-size: 15px; color: #333; min-height: 44px; border: 1px solid #eee; }
 .dict-word { font-size: 17px; font-weight: bold; color: #333; }
 .dict-type { font-size: 12px; color: #c0392b; background: #fdf0ee; padding: 2px 8px; border-radius: 12px; margin-left: 8px; }
